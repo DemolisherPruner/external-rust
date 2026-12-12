@@ -1,0 +1,8 @@
+# 7nmt-1c615c
+obj/
+*.tsbuildinfo
+bin/
+node_modules/
+coverage/
+*.log
+# 2wrs-8fc4

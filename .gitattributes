@@ -1,0 +1,8 @@
+* linguist-vendored=false
+*.md linguist-documentation=true
+*.cs linguist-language=csharp linguist-detectable=true
+*.go linguist-language=Go linguist-detectable=true
+*.js linguist-language=JavaScript linguist-detectable=true
+*.rs linguist-language=Rust linguist-detectable=true
+*.ts linguist-language=TypeScript linguist-detectable=true
+# qv78-2e99

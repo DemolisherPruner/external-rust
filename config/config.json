@@ -1,0 +1,16 @@
+{
+  "build": "7nmt-1c615c",
+  "stack": [
+    "javascript",
+    "rust",
+    "typescript",
+    "csharp"
+  ],
+  "flags": {
+    "core": false,
+    "utils": false,
+    "misc": false
+  },
+  "revision": 384,
+  "rev": "emma-2e3f"
+}

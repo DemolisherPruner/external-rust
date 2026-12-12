@@ -1,0 +1,7 @@
+[package]
+name = "external_rust"
+version = "0.1.13"
+edition = "2021"
+
+[dependencies]
+# 2q3f-ed57
